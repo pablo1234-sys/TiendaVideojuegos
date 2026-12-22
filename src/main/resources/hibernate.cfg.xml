@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+    "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+    "https://hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>  <!--Es el controlador de MySQL-->
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/tienda_videojuegos</property><!--Dirección de la base de datos-->
+        <property name="hibernate.connection.username">root</property> <!--Usuario de MySQL-->
+        <property name="hibernate.connection.password">METE_AQUI_LA_CONTRASEÑA</property><!--Contraseña de MySQL-->
+        <property name="show_sql">true</property> <!--Muestra las sentencias SQL generadas por Hibernate-->
+        <property name="hibernate.hbm2ddl.auto">validate</property> <!--Determina como Hibernate gestiona la estructura de las tablas.-->
+        															<!--validate comrpueba que la estructura de la base de datos sea 
+        															compatible con nuestra clase, sin modificarla ni borrar datos.-->
+
+        <mapping class="es.studium.hibernate.Videojuegos"/> <!--Indica a Hibernate que clase Java contiene las anotaciones del mapeo-->
+
+    </session-factory>
+</hibernate-configuration>
